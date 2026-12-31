@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn1_0021_经络病证__累及肝_N1353",
+  "dimension": "病证大类×累及脏腑",
+  "draft_title": "基于中医证候演化网络与计量学的【经络病证—累及肝】类1353个证候辨治规律横向统计综述",
+  "sample_size_N": 1353,
+  "top_core_symptoms": [
+    {
+      "symptom": "屈伸不利",
+      "freq": 111,
+      "pct": 8.2
+    },
+    {
+      "symptom": "口眼歪斜",
+      "freq": 83,
+      "pct": 6.1
+    },
+    {
+      "symptom": "肢体麻木或屈伸不利",
+      "freq": 69,
+      "pct": 5.1
+    },
+    {
+      "symptom": "肢体麻木不仁",
+      "freq": 59,
+      "pct": 4.4
+    },
+    {
+      "symptom": "半身不遂或肢体麻木",
+      "freq": 54,
+      "pct": 4.0
+    },
+    {
+      "symptom": "关节屈伸不利",
+      "freq": 41,
+      "pct": 3.0
+    },
+    {
+      "symptom": "痛有定处或游走不定",
+      "freq": 37,
+      "pct": 2.7
+    },
+    {
+      "symptom": "遇寒痛增，得温痛减",
+      "freq": 37,
+      "pct": 2.7
+    },
+    {
+      "symptom": "肢体麻木或半身不遂",
+      "freq": 35,
+      "pct": 2.6
+    },
+    {
+      "symptom": "痛有定处",
+      "freq": 32,
+      "pct": 2.4
+    },
+    {
+      "symptom": "口眼歪斜或半身不遂",
+      "freq": 30,
+      "pct": 2.2
+    },
+    {
+      "symptom": "舌强语謇",
+      "freq": 28,
+      "pct": 2.1
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "独活寄生汤",
+      "freq": 346,
+      "pct": 25.6
+    },
+    {
+      "formula": "乌头汤",
+      "freq": 176,
+      "pct": 13.0
+    },
+    {
+      "formula": "牵正散",
+      "freq": 172,
+      "pct": 12.7
+    },
+    {
+      "formula": "大秦艽汤",
+      "freq": 161,
+      "pct": 11.9
+    },
+    {
+      "formula": "蠲痹汤",
+      "freq": 144,
+      "pct": 10.6
+    },
+    {
+      "formula": "身痛逐瘀汤",
+      "freq": 120,
+      "pct": 8.9
+    },
+    {
+      "formula": "黄芪桂枝五物汤",
+      "freq": 110,
+      "pct": 8.1
+    },
+    {
+      "formula": "薏苡仁汤",
+      "freq": 103,
+      "pct": 7.6
+    },
+    {
+      "formula": "半夏白术天麻汤",
+      "freq": 92,
+      "pct": 6.8
+    },
+    {
+      "formula": "当归四逆汤",
+      "freq": 83,
+      "pct": 6.1
+    },
+    {
+      "formula": "补阳还五汤",
+      "freq": 73,
+      "pct": 5.4
+    },
+    {
+      "formula": "天麻钩藤饮",
+      "freq": 71,
+      "pct": 5.2
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "川芎",
+      "freq": 654,
+      "pct": 48.3
+    },
+    {
+      "herb": "当归",
+      "freq": 638,
+      "pct": 47.2
+    },
+    {
+      "herb": "桂枝",
+      "freq": 583,
+      "pct": 43.1
+    },
+    {
+      "herb": "防风",
+      "freq": 560,
+      "pct": 41.4
+    },
+    {
+      "herb": "独活",
+      "freq": 443,
+      "pct": 32.7
+    },
+    {
+      "herb": "全蝎",
+      "freq": 440,
+      "pct": 32.5
+    },
+    {
+      "herb": "地龙",
+      "freq": 420,
+      "pct": 31.0
+    },
+    {
+      "herb": "细辛",
+      "freq": 412,
+      "pct": 30.5
+    },
+    {
+      "herb": "白芍",
+      "freq": 405,
+      "pct": 29.9
+    },
+    {
+      "herb": "羌活",
+      "freq": 368,
+      "pct": 27.2
+    },
+    {
+      "herb": "红花",
+      "freq": 366,
+      "pct": 27.1
+    },
+    {
+      "herb": "桃仁",
+      "freq": 363,
+      "pct": 26.8
+    },
+    {
+      "herb": "赤芍",
+      "freq": 348,
+      "pct": 25.7
+    },
+    {
+      "herb": "天麻",
+      "freq": 333,
+      "pct": 24.6
+    },
+    {
+      "herb": "僵蚕",
+      "freq": 322,
+      "pct": 23.8
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "气虚血瘀证",
+      "freq": 112,
+      "pct": 8.3
+    },
+    {
+      "target_syndrome": "痰瘀痹阻证",
+      "freq": 101,
+      "pct": 7.5
+    },
+    {
+      "target_syndrome": "肝肾阴虚，虚风内动证",
+      "freq": 57,
+      "pct": 4.2
+    },
+    {
+      "target_syndrome": "痰热腑实，风痰上扰证",
+      "freq": 52,
+      "pct": 3.8
+    },
+    {
+      "target_syndrome": "肝肾亏虚、气血不足证",
+      "freq": 45,
+      "pct": 3.3
+    },
+    {
+      "target_syndrome": "瘀血阻络证",
+      "freq": 41,
+      "pct": 3.0
+    },
+    {
+      "target_syndrome": "痰瘀互结证",
+      "freq": 40,
+      "pct": 3.0
+    },
+    {
+      "target_syndrome": "寒凝血瘀证",
+      "freq": 37,
+      "pct": 2.7
+    },
+    {
+      "target_syndrome": "风痰阻络证",
+      "freq": 36,
+      "pct": 2.7
+    },
+    {
+      "target_syndrome": "瘀热互结证",
+      "freq": 34,
+      "pct": 2.5
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "血虚生风证",
+      "freq": 201,
+      "pct": 14.9
+    },
+    {
+      "syndrome": "气虚血瘀证",
+      "freq": 143,
+      "pct": 10.6
+    },
+    {
+      "syndrome": "风寒湿痹证",
+      "freq": 101,
+      "pct": 7.5
+    },
+    {
+      "syndrome": "肝阳上亢证",
+      "freq": 97,
+      "pct": 7.2
+    },
+    {
+      "syndrome": "痰瘀痹阻证",
+      "freq": 96,
+      "pct": 7.1
+    },
+    {
+      "syndrome": "风湿热痹（热痹）",
+      "freq": 94,
+      "pct": 6.9
+    },
+    {
+      "syndrome": "气滞血瘀证",
+      "freq": 91,
+      "pct": 6.7
+    },
+    {
+      "syndrome": "肝阳化风证",
+      "freq": 85,
+      "pct": 6.3
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "足三里",
+      "freq": 1774,
+      "pct": 131.1
+    },
+    {
+      "acupoint": "阳陵泉",
+      "freq": 903,
+      "pct": 66.7
+    },
+    {
+      "acupoint": "合谷",
+      "freq": 793,
+      "pct": 58.6
+    },
+    {
+      "acupoint": "曲池",
+      "freq": 789,
+      "pct": 58.3
+    },
+    {
+      "acupoint": "关元",
+      "freq": 785,
+      "pct": 58.0
+    },
+    {
+      "acupoint": "大椎",
+      "freq": 779,
+      "pct": 57.6
+    },
+    {
+      "acupoint": "脾俞",
+      "freq": 625,
+      "pct": 46.2
+    },
+    {
+      "acupoint": "阿是穴",
+      "freq": 615,
+      "pct": 45.5
+    },
+    {
+      "acupoint": "血海",
+      "freq": 609,
+      "pct": 45.0
+    },
+    {
+      "acupoint": "肾俞",
+      "freq": 602,
+      "pct": 44.5
+    }
+  ]
+}

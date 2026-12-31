@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0021_经络病证__累及肝_N1353",
+  "domain": "Syndrome",
+  "sample_size_N": 1353,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "经络病证累及肝N=1353证候辨治规律横向统计综述与方药配伍分析",
+      "seo_description": "基于1353例经络病证累及肝证候大数据，横向统计核心症状屈伸不利（8.2%）、口眼歪斜（6.1%），高频方剂独活寄生汤（25.6%）、乌头汤（13.0%），核心药材川芎（48.3%）、当归（47.2%），兼夹证以血虚生风证（14.9%）居首，为中医临床辨治与科研提供循证参考。",
+      "seo_keywords": [
+        "经络病证累及肝",
+        "1353例证候统计",
+        "独活寄生汤配伍规律",
+        "川芎当归高频药材",
+        "血虚生风证兼夹",
+        "中医证候计量学",
+        "经络病证方剂横向综述",
+        "气虚血瘀证传变"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的经络病证—累及肝类1353个证候辨治规律横向统计综述",
+      "summary": "本研究基于1353例经络病证累及肝证候数据，运用计量学与证候演化网络方法进行横向统计。结果显示核心症状以屈伸不利（8.2%）、口眼歪斜（6.1%）为主；高频方剂为独活寄生汤（25.6%）、乌头汤（13.0%）、牵正散（12.7%）；核心药材川芎（48.3%）、当归（47.2%）、桂枝（43.1%）使用率最高；兼夹证以血虚生风证（14.9%）、气虚血瘀证（10.6%）多见；传变靶证以气虚血瘀证（8.3%）、痰瘀痹阻证（7.5%）为主。针灸取穴以足三里、阳陵泉使用频率最高，为临床辨治提供数据支撑。",
+      "methodology_note": "采用多维正交分组法，以病证大类×累及脏腑为分组维度，对1353例证候数据进行症状频率统计、方剂配伍网络分析、药材关联规则挖掘及证候传变路径建模，结合计量学指标评估统计显著性与临床适用性。"
+    },
+    "zh-TW": {
+      "seo_title": "經絡病證累及肝N=1353證候辨治規律橫向統計綜述與方藥配伍分析",
+      "seo_description": "基於1353例經絡病證累及肝證候大資料，橫向統計核心症狀屈伸不利（8.2%）、口眼歪斜（6.1%），高頻方劑獨活寄生湯（25.6%）、烏頭湯（13.0%），核心藥材川芎（48.3%）、當歸（47.2%），兼夾證以血虛生風證（14.9%）居首，為中醫臨床辨治與科研提供循證參考。",
+      "seo_keywords": [
+        "經絡病證累及肝",
+        "1353例證候統計",
+        "獨活寄生湯配伍規律",
+        "川芎當歸高頻藥材",
+        "血虛生風證兼夾",
+        "中醫證候計量學",
+        "經絡病證方劑橫向綜述",
+        "氣虛血瘀證傳變"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的經絡病證—累及肝類1353個證候辨治規律橫向統計綜述",
+      "summary": "本研究基於1353例經絡病證累及肝證候資料，運用計量學與證候演化網路方法進行橫向統計。結果顯示核心症狀以屈伸不利（8.2%）、口眼歪斜（6.1%）為主；高頻方劑為獨活寄生湯（25.6%）、烏頭湯（13.0%）、牽正散（12.7%）；核心藥材川芎（48.3%）、當歸（47.2%）、桂枝（43.1%）使用率最高；兼夾證以血虛生風證（14.9%）、氣虛血瘀證（10.6%）多見；傳變靶證以氣虛血瘀證（8.3%）、痰瘀痺阻證（7.5%）為主。針灸取穴以足三里、陽陵泉使用頻率最高，為臨床辨治提供資料支撐。",
+      "methodology_note": "採用多維正交分組法，以病證大類×累及臟腑為分組維度，對1353例證候資料進行症狀頻率統計、方劑配伍網路分析、藥材關聯規則挖掘及證候傳變路徑建模，結合計量學指標評估統計顯著性與臨床適用性。"
+    },
+    "en": {
+      "seo_title": "Meridian Disorders Involving Liver: 1353-Case Statistical Review",
+      "seo_description": "1353 meridian-liver syndromes reviewed: joint stiffness (8.2%), Duhuo Jisheng Tang (25.6%), Chuanxiong 48.3%, Danggui 47.2%. Evidence-based TCM pattern analysis.",
+      "seo_keywords": [
+        "meridian disorders liver",
+        "1353 syndrome statistics",
+        "Duhuo Jisheng Tang formula",
+        "Chuanxiong Danggui pairing",
+        "TCM pattern differentiation",
+        "blood deficiency wind syndrome",
+        "qi deficiency blood stasis",
+        "acupoint Zusanli frequency"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of 1353 Meridian Disorder Syndromes Involving the Liver Based on TCM Syndrome Evolution Network and Metrology",
+      "summary": "This study analyzes 1353 meridian disorder syndromes involving the liver using metrological and syndrome evolution network methods. Core symptoms include joint stiffness (8.2%) and facial paralysis (6.1%). Top formulas are Duhuo Jisheng Tang (25.6%), Wutou Tang (13.0%), and Qianzheng San (12.7%). Leading herbs are Chuanxiong (48.3%), Danggui (47.2%), and Guizhi (43.1%). Comorbid patterns are dominated by Blood Deficiency Generating Wind (14.9%) and Qi Deficiency Blood Stasis (10.6%). Transmission targets center on Qi Deficiency Blood Stasis (8.3%) and Phlegm-Stasis Obstruction (7.5%). Acupoint Zusanli shows the highest frequency, providing evidence-based guidance for clinical practice.",
+      "methodology_note": "Multi-dimensional orthogonal grouping was applied using disease category × affected organ as the primary dimension. Frequency statistics, formula compatibility network analysis, herb association rule mining, and syndrome transmission path modeling were conducted on 1353 cases with metrological significance testing."
+    },
+    "ja": {
+      "seo_title": "経絡病証肝累及N=1353証候統計レビューと方剤配伍分析",
+      "seo_description": "1353例の経絡病証肝累及証候データを計量学的に分析。核心症状は屈伸不利（8.2%）、口眼歪斜（6.1%）。高頻度方剤は独活寄生湯（25.6%）、烏頭湯（13.0%）。核心生薬は川芎（48.3%）、当帰（47.2%）。兼夾証は血虚生風証（14.9%）が最多。",
+      "seo_keywords": [
+        "経絡病証肝累及",
+        "1353例証候統計",
+        "独活寄生湯配伍",
+        "川芎当帰高頻生薬",
+        "血虚生風証兼夾",
+        "中医証候計量学",
+        "気虚血瘀証伝変",
+        "足三里頻度"
+      ],
+      "paper_title": "中医証候進化ネットワークと計量学に基づく経絡病証―肝累及類1353証候の弁証論治規律に関する横断統計レビュー",
+      "summary": "本研究は1353例の経絡病証肝累及証候データを計量学と証候進化ネットワーク手法を用いて横断分析した。核心症状は屈伸不利（8.2%）、口眼歪斜（6.1%）が主。高頻度方剤は独活寄生湯（25.6%）、烏頭湯（13.0%）、牽正散（12.7%）。核心生薬は川芎（48.3%）、当帰（47.2%）、桂枝（43.1%）。兼夾証は血虚生風証（14.9%）、気虚血瘀証（10.6%）が多い。伝変標的証は気虚血瘀証（8.3%）、痰瘀痺阻証（7.5%）。鍼灸は足三里・陽陵泉の使用頻度が最高で、臨床弁証論治にデータ的根拠を提供する。",
+      "methodology_note": "多次元直交分组法を用い、病証大類×累及臓腑を分组次元として、1353例の証候データに対し症状頻度統計、方剤配伍ネットワーク分析、生薬関連ルールマイニング、証候伝変経路モデリングを実施し、計量学的有意性を評価した。"
+    },
+    "fr": {
+      "seo_title": "Syndromes Méridiens-Foie N=1353 : Revue Statistique TCM",
+      "seo_description": "Analyse de 1353 syndromes des méridiens impliquant le foie : symptôme principal raideur articulaire (8,2%), formule Duhuo Jisheng Tang (25,6%), plantes Chuanxiong 48,3%, Danggui 47,2%.",
+      "seo_keywords": [
+        "syndromes méridiens foie",
+        "1353 syndromes statistiques",
+        "formule Duhuo Jisheng Tang",
+        "Chuanxiong Danggui association",
+        "différenciation MTC",
+        "vide de sang vent",
+        "vide de qi stase sanguine",
+        "acupoint Zusanli"
+      ],
+      "paper_title": "Revue statistique transversale de 1353 syndromes des méridiens impliquant le foie basée sur le réseau d'évolution des syndromes et la métrologie en MTC",
+      "summary": "Cette étude analyse 1353 syndromes des méridiens impliquant le foie par méthodes métrologiques et réseau d'évolution des syndromes. Symptômes principaux : raideur articulaire (8,2%), paralysie faciale (6,1%). Formules dominantes : Duhuo Jisheng Tang (25,6%), Wutou Tang (13,0%), Qianzheng San (12,7%). Plantes principales : Chuanxiong (48,3%), Danggui (47,2%), Guizhi (43,1%). Comorbidités : Vent généré par vide de sang (14,9%), vide de qi avec stase sanguine (10,6%). Cibles de transmission : vide de qi-stase sanguine (8,3%), obstruction phlegme-stase (7,5%). Le point Zusanli présente la plus haute fréquence.",
+      "methodology_note": "Groupement orthogonal multidimensionnel appliqué avec la dimension maladie×organe. Statistiques de fréquence, analyse de réseau de compatibilité des formules, extraction de règles d'association des plantes et modélisation des voies de transmission sur 1353 cas avec tests de significativité métrologique."
+    },
+    "es": {
+      "seo_title": "Síndromes de Meridianos e Hígado N=1353: Revisión Estadística MTC",
+      "seo_description": "Análisis de 1353 síndromes de meridianos que afectan el hígado: síntoma principal rigidez articular (8,2%), fórmula Duhuo Jisheng Tang (25,6%), hierbas Chuanxiong 48,3%, Danggui 47,2%.",
+      "seo_keywords": [
+        "síndromes meridianos hígado",
+        "1353 síndromes estadísticas",
+        "fórmula Duhuo Jisheng Tang",
+        "Chuanxiong Danggui combinación",
+        "diferenciación MTC",
+        "vacío de sangre viento",
+        "vacío de qi estasis sanguínea",
+        "acupunto Zusanli"
+      ],
+      "paper_title": "Revisión estadística transversal de 1353 síndromes de meridianos que afectan el hígado basada en la red de evolución de síndromes y la metrología en MTC",
+      "summary": "Este estudio analiza 1353 síndromes de meridianos que afectan el hígado mediante métodos metroológicos y redes de evolución de síndromes. Síntomas principales: rigidez articular (8,2%), parálisis facial (6,1%). Fórmulas dominantes: Duhuo Jisheng Tang (25,6%), Wutou Tang (13,0%), Qianzheng San (12,7%). Hierbas principales: Chuanxiong (48,3%), Danggui (47,2%), Guizhi (43,1%). Comorbilidades: Viento generado por vacío de sangre (14,9%), vacío de qi con estasis sanguínea (10,6%). Dianas de transmisión: vacío de qi-estasis sanguínea (8,3%), obstrucción flema-estasis (7,5%). El punto Zusanli muestra la mayor frecuencia.",
+      "methodology_note": "Agrupación ortogonal multidimensional aplicada con la dimensión enfermedad×órgano. Estadísticas de frecuencia, análisis de red de compatibilidad de fórmulas, minería de reglas de asociación de hierbas y modelización de vías de transmisión sobre 1353 casos con pruebas de significancia metroológica."
+    }
+  }
+}

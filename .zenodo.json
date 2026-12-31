@@ -1,0 +1,29 @@
+{
+  "title": "A Cross-Sectional Statistical Review of 1353 Meridian Disorder Syndromes Involving the Liver Based on TCM Syndrome Evolution Network and Metrology",
+  "upload_type": "dataset",
+  "description": "TCM Index structured review topic tcm-paper-syn1-0021-meridian-disorders-involving-liver-n1353-163f8c (domain=syndrome, N=1353). Aggregate-only bibliometric statistics; no patient-level data.",
+  "creators": [
+    {
+      "name": "TRANSCEND DATA LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "traditional-chinese-medicine",
+    "syndrome",
+    "computational-tcm",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/12804",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631330",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}
